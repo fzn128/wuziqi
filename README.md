@@ -133,7 +133,7 @@ public void baizi()
 
 本项目采用 MIT License。
 
-Copyright (c) 2025 <fzn128>
+Copyright (c) 2025 fzn128
 
 完整许可文本见项目根目录的 LICENSE 文件。要点如下：
 
